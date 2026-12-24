@@ -4,7 +4,7 @@ Flask-SocketIO==5.3.6
 
 # Database
 pymongo==4.6.0
-dnspython==2.4.2
+dnspython==2.9.2
 
 # Machine Learning - Compatible versions
 tensorflow==2.15.0
