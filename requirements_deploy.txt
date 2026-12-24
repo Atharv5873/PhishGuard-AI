@@ -8,7 +8,7 @@ dnspython==2.4.2
 
 # Machine Learning - Compatible versions
 tensorflow==2.15.0
-scikit-learn==1.3.2
+scikit-learn==1.5.0
 xgboost==2.0.3
 pandas==2.1.4
 numpy==1.26.0
