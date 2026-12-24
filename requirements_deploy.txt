@@ -22,7 +22,7 @@ python-Levenshtein==0.21.1
 validators==0.22.0
 
 # Environment & Configuration
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Web Requests
 requests==2.31.0
