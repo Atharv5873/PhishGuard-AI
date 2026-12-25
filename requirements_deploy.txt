@@ -37,5 +37,5 @@ tqdm==4.66.1
 colorama==0.4.6
 
 # Development (optional)
-pytest==7.4.3
+pytest==9.0.3
 pytest-cov==4.1.0
